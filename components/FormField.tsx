@@ -2,6 +2,9 @@ import React from 'react'
 import {FormControl, FormItem, FormLabel, FormMessage} from "@/components/ui/form";
 import {Input} from "@/components/ui/input";
 import {Controller, FieldValues, Path, Control} from "react-hook-form";
+// eslint-disable-next-line @typescript-eslint/ban-ts-comment
+// @ts-expect-error
+import {T} from "tailwindcss/dist/types-B254mqw1";
 
 interface FormFieldProps<T extends FieldValues> {
     control: Control<T>;
